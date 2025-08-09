@@ -1,0 +1,1 @@
+g++ -std=c++11-0 Lab3 main.cpp
